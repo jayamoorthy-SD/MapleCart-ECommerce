@@ -1,0 +1,85 @@
+﻿@{
+    ViewData["Title"] = "Maple Cart";
+}
+
+<h1 class="text-center mt-4">
+    Maple Cart Application
+</h1>
+
+<hr />
+
+<div class="row">
+
+    <div class="col-md-3 mb-3">
+        <a asp-controller="Products"
+           asp-action="Index"
+           class="btn btn-primary w-100">
+            Products
+        </a>
+    </div>
+
+    <div class="col-md-3 mb-3">
+        <a asp-controller="Categories"
+           asp-action="Index"
+           class="btn btn-success w-100">
+            Categories
+        </a>
+    </div>
+
+    <div class="col-md-3 mb-3">
+        <a asp-controller="Customers"
+           asp-action="Index"
+           class="btn btn-warning w-100">
+            Customers
+        </a>
+    </div>
+
+    <div class="col-md-3 mb-3">
+        <a asp-controller="CartItems"
+           asp-action="Index"
+           class="btn btn-info w-100">
+            Cart
+        </a>
+    </div>
+
+    <div class="col-md-3 mb-3">
+        <a asp-controller="Orders"
+           asp-action="Index"
+           class="btn btn-dark w-100">
+            Orders
+        </a>
+    </div>
+
+    <div class="col-md-3 mb-3">
+        <a asp-controller="OrderDetails"
+           asp-action="Index"
+           class="btn btn-secondary w-100">
+            Order Details
+        </a>
+    </div>
+
+    <div class="col-md-3 mb-3">
+        <a asp-controller="Payments"
+           asp-action="Index"
+           class="btn btn-danger w-100">
+            Payments
+        </a>
+    </div>
+
+    <div class="col-md-3 mb-3">
+        <a asp-area="Identity"
+           asp-page="/Account/Login"
+           class="btn btn-outline-primary w-100">
+            Login
+        </a>
+    </div>
+
+    <div class="col-md-3 mb-3">
+        <a asp-area="Identity"
+           asp-page="/Account/Register"
+           class="btn btn-outline-success w-100">
+            Register
+        </a>
+    </div>
+
+</div>

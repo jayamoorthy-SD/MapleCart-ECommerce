@@ -1,0 +1,61 @@
+@model IEnumerable<Maple_Cart_Application.Models.CartItem>
+
+@{
+    ViewData["Title"] = "Index";
+}
+
+<h1>Index</h1>
+
+<p>
+    <a asp-action="Create">Create New</a>
+</p>
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.CustomerId)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.ProductId)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Quantity)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Customer)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Product)
+            </th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model) {
+        <tr>
+            <td>
+                @Html.DisplayFor(model => item.CustomerId)
+            </td>
+            <td>
+                @Html.DisplayFor(model => item.ProductId)
+            </td>
+            <td>
+                @Html.DisplayFor(model => item.Quantity)
+            </td>
+            <td>
+                @Html.DisplayFor(model => item.Customer)
+            </td>
+            <td>
+                @Html.DisplayFor(model => item.Product)
+            </td>
+            <td>
+                <a asp-action="Edit" asp-route-id="@item.CartItemId">Edit</a> |
+                <a asp-action="Details" asp-route-id="@item.CartItemId">Details</a> |
+                <a asp-action="Delete" asp-route-id="@item.CartItemId">Delete</a>
+            </td>
+                <td>@item.Product?.Name</td>
+                <td>@item.Quantity</td>
+        </tr>
+}
+    </tbody>
+</table>
